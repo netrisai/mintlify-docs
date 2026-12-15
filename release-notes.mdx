@@ -1,11 +1,15 @@
 ---
 title: "Release Notes"
 rss: true
+groups:
+  - "customers"
 ---
 
 {/* source: Netris 4.20.0 release notes */}
 
 <Update label="November 5, 2026" tags={["4.20.0"]} description="Netris 4.20.0 Release Notes">
+  I am making another update
+
   ### What's new in Netris 4.20.0?
 
   Here is my update
@@ -52,7 +56,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.16.0.html */}
-<Update label="September 2, 2026" description="Netris 4.16.0 Release Notes" tags={["4.16.0"]}>
+
+<Update label="September 2, 2026" tags={["4.16.0"]} description="Netris 4.16.0 Release Notes">
   ### What's new in Netris 4.16.0?
 
   This release brings centralized log forwarding to the switch fabric: syslog destinations are now configured once in an Inventory Profile and applied across every Netris-managed switch platform. It also adds support for Cumulus Linux 5.18.0, validation that rejects unworkable IPv6 Router Advertisement and route-map settings before they reach the fabric, along with fixes across VPC peering, V-Net configuration, ACL enforcement, and BGP session and port health reporting.
@@ -79,7 +84,6 @@ rss: true
   - Fixed the switch agent attempting to configure interfaces that the Netris Controller has not yet discovered or inventoried, resulting in an invalid configuration. Affected platforms: Arista. Found in Netris 4.14 and later.
   - Fixed VPC peering routes not being learned on switches that host only one of the two peered VPCs. Affected platforms: Cumulus. Found in Netris 4.15 and later.
   - V-Net configuration is now fully withdrawn from the switch when the corresponding object is removed or disabled, including:
-
     - anycast MAC address configuration when a gateway is removed from a V-Net
     - bridge member configuration on member ports when a V-Net is disabled
 
@@ -105,7 +109,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.15.0.html */}
-<Update label="August 18, 2026" description="Netris 4.15.0 Release Notes" tags={["4.15.0"]}>
+
+<Update label="August 18, 2026" tags={["4.15.0"]} description="Netris 4.15.0 Release Notes">
   ### What's new in Netris 4.15.0?
 
   This release focuses on expanded platform coverage and operational visibility: IPv6 Neighbor Discovery extends to SONiC and Arista, Custom Arista Configuration Snippets, and API Trace/Correlation IDs in the Netris API logs for end-to-end request tracking. It also includes fixes for topology visualization and Arista ACL handling.
@@ -113,7 +118,6 @@ rss: true
   ### Features
 
   - **IPv6 Neighbor Discovery for V-Nets** (SONiC, Arista). A new IPv6 Neighbor Discovery configuration section on V-Nets lets operators explicitly control IPv6 RA behavior and advertise DNS server information alongside RA, including:
-
     - Router Advertisement state (Enabled / Disabled / vendor Default) with configurable Lifetime and Interval per V-Net
     - RDNSS (Recursive DNS Server) advertisement per RFC 8106 — up to three IPv6 DNS servers with configurable lifetime, so IPv6 clients receive DNS server information via RA without requiring DHCPv6
   - **Custom Arista Configuration Snippets**. Snippets are plain EOS CLI configuration fragments. The agent merges them into the configuration it generates before that configuration is applied to the switch, giving you a supported path to apply local customizations.
@@ -153,7 +157,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.14.0.html */}
-<Update label="July 31, 2026" description="Netris 4.14.0 Release Notes" tags={["4.14.0"]}>
+
+<Update label="July 31, 2026" tags={["4.14.0"]} description="Netris 4.14.0 Release Notes">
   ### What's new in Netris 4.14.0?
 
   Netris 4.14.0 is a feature release focused on fabric flexibility and multi-tenant scale. It decouples BGP session placement from physical port topology and exposes InfiniBand fabric path visibility through the Netris API. It also extends DHCPv6 relay support to more switch platforms, extends Server Cluster provisioning, and ships a substantial set of platform bug fixes.
@@ -209,7 +214,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.13.0.html */}
-<Update label="July 15, 2026" description="Netris 4.13.0 Release Notes" tags={["4.13.0"]}>
+
+<Update label="July 15, 2026" tags={["4.13.0"]} description="Netris 4.13.0 Release Notes">
   ### What's new in Netris 4.13.0?
 
   This release introduces the ability to configure IPv6 Neighbor Discovery (ND) Router Advertisement (RA) parameters, including Prefix Advertisement (PA) options and RDNSS, as well as standalone DHCPv6 relay support for V-Nets. The NVLink agent is now part of the standard Netris distribution for production NVL72 deployments, alongside added support for Cumulus Linux 5.16.5 and 5.16.6. Operators also gain background CSV exports that respect UI filters. Bug fixes across the eBGP page, LAG database consistency, Redis stability, port allocation, IPsec traffic handling by SoftGate, controller license reporting, and interface selection round out the release.
@@ -217,7 +223,6 @@ rss: true
   ### Features
 
   - **IPv6 Neighbor Discovery for V-Nets** (Cumulus). A new IPv6 Neighbor Discovery configuration section on V-Nets lets operators explicitly control IPv6 RA behavior and advertise DNS server information alongside RA, including:
-
     - Router Advertisement state (Enabled / Disabled / vendor Default) with configurable Lifetime and Interval per V-Net
     - RDNSS (Recursive DNS Server) advertisement per RFC 8106 — up to three IPv6 DNS servers with configurable lifetime, so IPv6 clients receive DNS server information via RA without requiring DHCPv6
   - **DHCPv6 Relay for V-Nets** (Cumulus). V-Nets can now relay DHCPv6 client requests to external DHCPv6 servers, including cross-VPC relay through VPC peering, bringing managed IPv6 address assignment to parity with existing IPv4 DHCP relay support.
@@ -254,7 +259,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.12.0.html */}
-<Update label="July 2, 2026" description="Netris 4.12.0 Release Notes" tags={["4.12.0"]}>
+
+<Update label="July 2, 2026" tags={["4.12.0"]} description="Netris 4.12.0 Release Notes">
   ### What's new in Netris 4.12.0?
 
   This release expands observability with native NVIDIA NetQ integration, adds the ability to explicitly designate EVPN Route Servers to improve scalability in larger fabric topologies, and introduces configurable ESI-ID generation for multi-homing deployments. It also brings Cumulus Linux 5.16+ compatibility improvements for newer NVIDIA hardware and BER monitoring, strengthens Cumulus agent resilience during transient fabric events, makes large-deployment inventory easier to navigate with new filtering options, and delivers reliability improvements across HA upgrades, large-scale deployments, and host networking.
@@ -298,7 +304,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.11.0.html */}
-<Update label="June 15, 2026" description="Netris 4.11.0 Release Notes" tags={["4.11.0"]}>
+
+<Update label="June 15, 2026" tags={["4.11.0"]} description="Netris 4.11.0 Release Notes">
   ### What's new in Netris 4.11.0?
 
   <Warning>
@@ -312,7 +319,6 @@ rss: true
   ### Enhancements
 
   - **Performance at Scale**. Improved controller performance and responsiveness for large-scale deployments, including:
-
     - Topology
     - Network Links
     - Network Interfaces
@@ -344,7 +350,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.10.0.html */}
-<Update label="May 19, 2026" description="Netris 4.10.0 Release Notes" tags={["4.10.0"]}>
+
+<Update label="May 19, 2026" tags={["4.10.0"]} description="Netris 4.10.0 Release Notes">
   ### What's new in Netris 4.10.0?
 
   <Warning>
@@ -391,7 +398,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.9.0.html */}
-<Update label="April 30, 2026" description="Netris 4.9.0 Release Notes" tags={["4.9.0"]}>
+
+<Update label="April 30, 2026" tags={["4.9.0"]} description="Netris 4.9.0 Release Notes">
   ### What's new in Netris 4.9.0?
 
   ### Features
@@ -431,7 +439,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.8.0.html */}
-<Update label="April 15, 2026" description="Netris 4.8.0 Release Notes" tags={["4.8.0"]}>
+
+<Update label="April 15, 2026" tags={["4.8.0"]} description="Netris 4.8.0 Release Notes">
   ### What's new in Netris 4.8.0?
 
   ### Features
@@ -455,7 +464,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.7.0.html */}
-<Update label="March 11, 2026" description="Netris 4.7.0 Release Notes" tags={["4.7.0"]}>
+
+<Update label="March 11, 2026" tags={["4.7.0"]} description="Netris 4.7.0 Release Notes">
   ### What's new in Netris 4.7.0?
 
   ### Features
@@ -477,7 +487,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.6.1.html */}
-<Update label="February 27, 2026" description="Netris 4.6.1 Release Notes" tags={["4.6.1"]}>
+
+<Update label="February 27, 2026" tags={["4.6.1"]} description="Netris 4.6.1 Release Notes">
   ### What's new in Netris 4.6.1?
 
   ### Features
@@ -502,7 +513,6 @@ rss: true
   - Updated Alpine base container image to Alpine 3.19.9
   - Updated Golang to 1.26.0
   - Updated other affected dependencies to the following versions:
-
     - nginx: 1.29.4-alpine
     - bitnami / nginx / 1.29.5-2
     - bitnami / redis / 8.6.1-0
@@ -559,7 +569,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.6.0.html */}
-<Update label="February 10, 2026" description="Netris 4.6.0 Release Notes" tags={["4.6.0"]}>
+
+<Update label="February 10, 2026" tags={["4.6.0"]} description="Netris 4.6.0 Release Notes">
   ### What's new in Netris 4.6.0?
 
   ### Features
@@ -584,8 +595,7 @@ rss: true
   - **Topology validation** added new fields in custom JSON.
   - **Added switch port health checks**. Switch port healt checks now include Bit Error Rate (BER) and temperature monitoring on NVUE-supported platforms.
   - **Performance and UI improvements.**
-
-    - Add Network &gt; Links page showing all topology links.
+    - Add Network > Links page showing all topology links.
     - Tags are now Labels to remove confusion with VLAN tags.
     - Added NIC stats for Generic/agentless server type derived from switch ports.
     - Improved database scalability in larger deployments.
@@ -623,7 +633,7 @@ rss: true
   - Fixed SoftGate HS DNAT with Port Groups.
   - Fixed SNAT is not working when traffic is destined to a host behind DNAT rule.
   - Fixed NHN impacting North-South traffic when configuring East-West host networking.
-  - Fixed Topology&gt;Interface&gt;Details showing incorrect optical graph data.
+  - Fixed Topology>Interface>Details showing incorrect optical graph data.
   - Fixed VPC peering with L3VPN Vnets on NVUE platforms.
 
   **Deprecation Notices**
@@ -647,7 +657,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.5.3.html */}
-<Update label="August 27, 2025" description="Netris 4.5.3 Release Notes" tags={["4.5.3"]}>
+
+<Update label="August 27, 2025" tags={["4.5.3"]} description="Netris 4.5.3 Release Notes">
   ### What's new in Netris 4.5.3?
 
   ### Features
@@ -700,7 +711,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.4.0.html */}
-<Update label="May 15, 2025" description="Netris 4.4.0 Release Notes" tags={["4.4.0"]}>
+
+<Update label="May 15, 2025" tags={["4.4.0"]} description="Netris 4.4.0 Release Notes">
   ### What's new in Netris 4.4.0?
 
   ### Features
@@ -761,7 +773,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.3.0.html */}
-<Update label="July 31, 2024" description="Netris 4.3.0 Release Notes" tags={["4.3.0"]}>
+
+<Update label="July 31, 2024" tags={["4.3.0"]} description="Netris 4.3.0 Release Notes">
   ### What's new in Netris 4.3.0?
 
   ### Features
@@ -794,7 +807,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.2.0.html */}
-<Update label="May 1, 2024" description="Netris 4.2.0 Release Notes" tags={["4.2.0"]}>
+
+<Update label="May 1, 2024" tags={["4.2.0"]} description="Netris 4.2.0 Release Notes">
   ### What's new in Netris 4.2.0?
 
   ### Features
@@ -819,7 +833,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.1.1.html */}
-<Update label="January 31, 2024" description="Netris 4.1.1 Release Notes" tags={["4.1.1"]}>
+
+<Update label="January 31, 2024" tags={["4.1.1"]} description="Netris 4.1.1 Release Notes">
   ### What's new in Netris 4.1.1?
 
   ### Features
@@ -858,20 +873,21 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/4.0.0.html */}
-<Update label="July 25, 2023" description="Netris 4.0.0 Release Notes" tags={["4.0.0"]}>
+
+<Update label="July 25, 2023" tags={["4.0.0"]} description="Netris 4.0.0 Release Notes">
   ### What's new in Netris 4.0.0?
 
   ### Features
 
   **Multi-VPC & Multi-VRF support**
 
-    - Netris 4.0.0 enables the configuration of multiple isolated VPCs within the same hardware. Each Netris VPC runs an isolated virtual routing and forwarding table (VRF) with BGP, static routing, and looking glass (centralized routing table lookup) support. Netris VPCs also provide isolated IPAM and V-Net (Layer2 with default gateway).
-    - Netris SoftGate provided services: Load Balancer, NAT, Border Router, and SiteMesh are currently limited to a single, default VPC and will support multiple VPCs in the next release.
+  - Netris 4.0.0 enables the configuration of multiple isolated VPCs within the same hardware. Each Netris VPC runs an isolated virtual routing and forwarding table (VRF) with BGP, static routing, and looking glass (centralized routing table lookup) support. Netris VPCs also provide isolated IPAM and V-Net (Layer2 with default gateway).
+  - Netris SoftGate provided services: Load Balancer, NAT, Border Router, and SiteMesh are currently limited to a single, default VPC and will support multiple VPCs in the next release.
 
   **EVPN/VXLAN Multi-homing**
 
-    - Automatic Multi-Homed LAG with LACP is designed to provide easy and automatic physical network link redundancy for servers. There is no need for the network and systems engineers to negotiate the LAG and LACP settings manually anymore. Netris-managed switch-fabric now monitors LACP messages coming from servers and, by leveraging powerful EVPN/VXLAN capabilities of modern switches, will automatically make appropriate pairs of switch ports form a Link Aggregation with active/active or active/standby (depending on which the switch vendor supports mode) configurations.
-    - Manual Multi-Homed LAG – while Automatic LAG is easy and convenient, there may be some special cases when the user needs to create a defined LAG/AGG interface and specify which switch ports exactly can and should be in the same LAG and with LACP on/off mode. This functionality is also based on EVPN/VXLAN multihoming. Hence you can configure MH-LAG across any switches, no matter if two switches are linked directly or transiting a spine switch.
+  - Automatic Multi-Homed LAG with LACP is designed to provide easy and automatic physical network link redundancy for servers. There is no need for the network and systems engineers to negotiate the LAG and LACP settings manually anymore. Netris-managed switch-fabric now monitors LACP messages coming from servers and, by leveraging powerful EVPN/VXLAN capabilities of modern switches, will automatically make appropriate pairs of switch ports form a Link Aggregation with active/active or active/standby (depending on which the switch vendor supports mode) configurations.
+  - Manual Multi-Homed LAG – while Automatic LAG is easy and convenient, there may be some special cases when the user needs to create a defined LAG/AGG interface and specify which switch ports exactly can and should be in the same LAG and with LACP on/off mode. This functionality is also based on EVPN/VXLAN multihoming. Hence you can configure MH-LAG across any switches, no matter if two switches are linked directly or transiting a spine switch.
 
   ### Bug fixes
 
@@ -890,7 +906,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.5.0.html */}
-<Update label="October 24, 2023" description="Netris 3.5.0 Release Notes" tags={["3.5.0"]}>
+
+<Update label="October 24, 2023" tags={["3.5.0"]} description="Netris 3.5.0 Release Notes">
   ### What's new in Netris 3.5.0?
 
   ### Features
@@ -907,7 +924,6 @@ rss: true
   4. New locations (Metros) of Equinix Metal:
 
      he following locations (Metros) of Equinix Metal are added in Netris:
-
      - Montreal
      - Helsinki
      - Stockholm
@@ -936,7 +952,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.4.4.html */}
-<Update label="September 29, 2023" description="Netris 3.4.4 Release Notes" tags={["3.4.4"]}>
+
+<Update label="September 29, 2023" tags={["3.4.4"]} description="Netris 3.4.4 Release Notes">
   ### What's new in Netris 3.4.4?
 
   ### Features
@@ -973,7 +990,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.4.3.html */}
-<Update label="November 9, 2023" description="Netris 3.4.3 Release Notes" tags={["3.4.3"]}>
+
+<Update label="November 9, 2023" tags={["3.4.3"]} description="Netris 3.4.3 Release Notes">
   ### What's new in Netris 3.4.3?
 
   ### Bug fixes
@@ -991,7 +1009,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.4.0.html */}
-<Update label="March 6, 2023" description="Netris 3.4.0 Release Notes" tags={["3.4.0"]}>
+
+<Update label="March 6, 2023" tags={["3.4.0"]} description="Netris 3.4.0 Release Notes">
   ### What's new in Netris 3.4.0?
 
   ### New Platform Integration
@@ -1014,15 +1033,15 @@ rss: true
 
   **SoftGate maintenance mode**
 
-    Maintenance mode for SoftGate nodes can be enabled through editing each SoftGate node under Net→Inventory. When SoftGate is set for maintenance mode Netris agent will try to offload the traffic on another node so you can safely perform maintenance on deactivated SoftGate.
+  Maintenance mode for SoftGate nodes can be enabled through editing each SoftGate node under Net→Inventory. When SoftGate is set for maintenance mode Netris agent will try to offload the traffic on another node so you can safely perform maintenance on deactivated SoftGate.
 
   **Multi-interface SoftGate (experimental)**
 
-    This feature allows you to instruct SoftGate to bind each V-Net to a specified interface (instead of bond0.`<vlanid>`) by using V-Net tags (int=”eth7”). This feature is only available for VPC Anywhere (switch fabric = dot1q Trunk). The anticipated use case is to use Netris SoftGate as a virtual machine to perform as a gateway for the VMware cluster (instead of using VMware NSX) Read the documentation for this feature.
+  This feature allows you to instruct SoftGate to bind each V-Net to a specified interface (instead of bond0.`<vlanid>`) by using V-Net tags (int=”eth7”). This feature is only available for VPC Anywhere (switch fabric = dot1q Trunk). The anticipated use case is to use Netris SoftGate as a virtual machine to perform as a gateway for the VMware cluster (instead of using VMware NSX) Read the documentation for this feature.
 
   **Host reservation with type sys**
 
-    Netris API (RestAPI only) allows reserving hosts in the IPAM. The anticipated use case is to be able to reserve some IP addresses that are being statically used by any systems so Netris doesn’t assume they are free for DHCP and Load Balancer use.
+  Netris API (RestAPI only) allows reserving hosts in the IPAM. The anticipated use case is to be able to reserve some IP addresses that are being statically used by any systems so Netris doesn’t assume they are free for DHCP and Load Balancer use.
 
   ### Bug fixes
 
@@ -1048,18 +1067,19 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.3.0.html */}
-<Update label="December 5, 2022" description="Netris 3.3.0 Release Notes" tags={["3.3.0"]}>
+
+<Update label="December 5, 2022" tags={["3.3.0"]} description="Netris 3.3.0 Release Notes">
   ### What's new in Netris 3.3.0?
 
   ### Features
 
   **V-Net tags.**
 
-    Equinix Metal users can now optionally use tags for associating servers with Netris V-Net service. This comes handy, especially for Infrastructure as Code (IaC) situations, to request servers and network resources in a single iteration.
+  Equinix Metal users can now optionally use tags for associating servers with Netris V-Net service. This comes handy, especially for Infrastructure as Code (IaC) situations, to request servers and network resources in a single iteration.
 
   **Create V-Net based on existing unmanaged Layer-2 services in Bare Metal Cloud environments.**
 
-    Layer-2 services that exist in a bare metal cloud environment but are not yet part of any service that is managed by Netris will show up under the V-Nets section marked as Unmanaged. Users can use the “Manage” function to easily create a new V-Net service that will automatically apply the VLAN id and the list of servers associated with.
+  Layer-2 services that exist in a bare metal cloud environment but are not yet part of any service that is managed by Netris will show up under the V-Nets section marked as Unmanaged. Users can use the “Manage” function to easily create a new V-Net service that will automatically apply the VLAN id and the list of servers associated with.
 
   ### Bug fixes
 
@@ -1096,7 +1116,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.2.1.html */}
-<Update label="October 5, 2022" description="Netris 3.2.1 Release Notes" tags={["3.2.1"]}>
+
+<Update label="October 5, 2022" tags={["3.2.1"]} description="Netris 3.2.1 Release Notes">
   ### What's new in Netris 3.2.1?
 
   This minor release of Netris is focused on delivering a few critical fixes.
@@ -1121,7 +1142,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.2.0.html */}
-<Update label="September 22, 2022" description="Netris 3.2.0 Release Notes" tags={["3.2.0"]}>
+
+<Update label="September 22, 2022" tags={["3.2.0"]} description="Netris 3.2.0 Release Notes">
   One thing missing beyond the public cloud is the self-service VPC Networking of the public cloud. Your Elastic load balancers, self-service network firewall, self-service NAT and DHCP, and self-service site-to-site VPN.
 
   With Netris 3.2.0, we bring the VPC-Networking Anywhere concept to your existing brownfield enterprise network, existing colo network, and edge network.
@@ -1163,7 +1185,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.1.0.html */}
-<Update label="August 1, 2022" description="Netris 3.1.0 Release Notes" tags={["3.1.0"]}>
+
+<Update label="August 1, 2022" tags={["3.1.0"]} description="Netris 3.1.0 Release Notes">
   Kubernetes was born in the public cloud, and made its way everywhere. S3 storage was born in the public cloud and made its way everywhere. The 3rd thing that is missing beyond the public cloud is the self-service VPC Networking of the public cloud.
 
   With Netris 3.1.0 we start bringing VPC Networking to anywhere. We start delivering on this important mission with our partner Equinix. Today we bring VPC Networking to Equinix Metal.
@@ -1210,7 +1233,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/3.0.0.html */}
-<Update label="October 6, 2021" description="Netris 3.0.0 Release Notes" tags={["3.0.0"]}>
+
+<Update label="October 6, 2021" tags={["3.0.0"]} description="Netris 3.0.0 Release Notes">
   ### What's new in Netris 3.0.0?
 
   We are thrilled to announce the 3.0 version of Netris, the Automatic NetOps. Netris automatically generates assured configurations for open-networking switches running Linux and FRR, as well as leverages the power of DPDK, Wireguard, and other open-source software to enable production-grade routing, server load balancing, NAT, and site-to-site VPN services running on a commodity Linux server. Netris safely and automatically operates your on-prem physical network with a cloud-like user experience.
@@ -1250,7 +1274,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/2.9.0.html */}
-<Update label="March 5, 2021" description="Netris 2.9.0 Release Notes" tags={["2.9.0"]}>
+
+<Update label="March 5, 2021" tags={["2.9.0"]} description="Netris 2.9.0 Release Notes">
   ### What's new in Netris 2.9.0?
 
   - Native **Kubernetes** Networking and Load-Balancing
@@ -1282,7 +1307,8 @@ rss: true
 </Update>
 
 {/* source: https://www.netris.io/docs/en/latest/release-notes/2.8.0.html */}
-<Update label="May 13, 2020" description="Netris 2.8.0 Release Notes" tags={["2.8.0"]}>
+
+<Update label="May 13, 2020" tags={["2.8.0"]} description="Netris 2.8.0 Release Notes">
   ### What's new in Netris 2.8.0?
 
   ### Features
