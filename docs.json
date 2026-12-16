@@ -15,7 +15,7 @@
   "logo": {
     "light": "/logo/netris-light.png",
     "dark": "/logo/netris-dark.png",
-    "href": "https://www.netris.io"
+    "href": "https://netris.mintlify.site/"
   },
   "favicon": "/favicon.png",
   "navbar": {
