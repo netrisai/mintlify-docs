@@ -7,7 +7,7 @@
     "light": "#609fff"
   },
   "appearance": {
-    "default": "light"
+    "default": "dark"
   },
   "fonts": {
     "family": "Montserrat"
@@ -34,15 +34,16 @@
         "tabs": [
           {
             "tab": "Overview",
-            "groups": [
+            "pages": [
+              "index",
               {
                 "group": "Get Started",
+                "public": true,
                 "pages": [
                   "introduction",
                   "definitions",
                   "netris-architecture"
-                ],
-                "public": true
+                ]
               },
               {
                 "group": "Try & Learn",
