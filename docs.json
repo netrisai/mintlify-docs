@@ -35,14 +35,14 @@
           {
             "tab": "Overview",
             "pages": [
-              "index",
               {
                 "group": "Get Started",
                 "public": true,
                 "pages": [
                   "introduction",
                   "definitions",
-                  "netris-architecture"
+                  "netris-architecture",
+                  "index"
                 ]
               },
               {
