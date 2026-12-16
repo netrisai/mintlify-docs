@@ -1,5 +1,8 @@
 ---
 title: "CloudStack: Server Configuration and Software Installation"
+groups:
+  - "netris"
+  - "partners"
 ---
 
 Here we are going to configure the servers' network, install the `netris-cloudstack` agents on hypervisors, install CloudStack management software on `Server 1`, and install the CloudStack agent on `Server 2-4`.
@@ -111,7 +114,7 @@ ip route show
 cat /proc/net/bonding/bond0
 ```
 
-****Best Practices****
+**Best Practices**
 
   - Keep eno1 isolated from the Netris fabric to ensure uninterrupted OOB management access.
   - Regularly monitor the bond interface (bond0) for any link failures or misconfigurations.

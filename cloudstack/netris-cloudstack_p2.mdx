@@ -1,5 +1,8 @@
 ---
 title: "CloudStack: Prerequisites"
+groups:
+  - "netris"
+  - "partners"
 ---
 
 [Switch fabric up & running](/vpc-gateways-with-managed-fabric) and [connected to ISP](/bgp)
@@ -307,7 +310,7 @@ This section explains how to create the links **step-by-step** while considering
 
 ✔ **Server 1 Does Not Use Underlay** Unlike CloudStack hypervisors, **Server 1 does not have the Netris-CloudStack Agent installed**. This means it does **not require VXLAN encapsulation** and instead **operates on a VLAN-based connection**.
 
-**✔ **Dynamic Hypervisor Integration****
+**✔ Dynamic Hypervisor Integration**
 
   - **With OOB**: Hypervisors get **instant network provisioning** via `netris-cloudstack-agent`.
   - **Without OOB**: Hypervisors initially operate on **VLAN-based temporary connectivity**, later transitioning to **Underlay-enabled VXLAN networking**.
@@ -341,22 +344,22 @@ resource "netris_link" "srv2-eth1-to-leaf1-swp2" {
 
 This step is crucial for **BGP/EVPN VXLAN integration** with hypervisor networking. Enabling this optimization ensures that a large number of **hypervisor virtual networking EVPN prefixes** do not overflow the **switch TCAM**, maintaining efficient and scalable routing within the network fabric.
 
-**⚠ **Warning: This is a disruptive action!****
+**⚠ Warning: This is a disruptive action!**
 
   Do **not** apply this change in a **production environment** without proper planning and scheduled maintenance. Enabling this setting **reconfigures the fabric**, which may cause temporary disruptions in **BGP peerings and VXLAN routing**.
 
-****Navigate to Inventory Profiles****
+**Navigate to Inventory Profiles**
 
   1. Go to **Network** → **Inventory Profiles**.
   2. Open the **inventory profile** used during the creation of the switches.
 
-****Enable the Optimize BGP Overlay Option****
+**Enable the Optimize BGP Overlay Option**
 
   1. Locate the **Fabric Settings** section within the profile.
   2. **Enable** the checkbox for **Optimize BGP Overlay for Hypervisor Integrated Fabric**.
   3. **Leave all other fabric-related settings unchanged.** (Modifying unrelated settings may lead to unexpected behavior.)
 
-****Save and Apply Changes****
+**Save and Apply Changes**
 
   1. **Review** the updated settings to confirm accuracy.
   2. Click **Save** to apply the changes.
